@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر سناب بلس - مميزات حصرية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #000;
+            color: #fff;
+            direction: rtl;
+            text-align: center;
+        }
+        header {
+            background: linear-gradient(135deg, #FFFC00, #FFE000);
+            padding: 100px 20px 80px;
+            color: #000;
+        }
+        header h1 {
+            font-size: 52px;
+            margin: 0 0 20px;
+            font-weight: 700;
+        }
+        header p {
+            font-size: 24px;
+            margin: 0 0 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .explore-link {
+            display: inline-block;
+            background: #000;
+            color: #FFFC00;
+            padding: 18px 50px;
+            font-size: 22px;
+            font-weight: 700;
+            border-radius: 999px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        .explore-link:hover {
+            background: #111;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+        }
+        .explore-note {
+            margin-top: 30px;
+            font-size: 20px;
+            color: #000;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+        h2 {
+            font-size: 40px;
+            margin-bottom: 50px;
+            color: #FFFC00;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            text-align: right;
+        }
+        .feature {
+            background: #111;
+            padding: 40px 30px;
+            border-radius: 20px;
+            border: 1px solid #333;
+            transition: transform 0.3s;
+        }
+        .feature:hover {
+            transform: translateY(-10px);
+        }
+        .feature i {
+            font-size: 50px;
+            color: #FFFC00;
+            margin-bottom: 24px;
+        }
+        .feature h3 {
+            font-size: 26px;
+            margin: 0 0 16px;
+            color: #fff;
+        }
+        .feature p {
+            font-size: 18px;
+            color: #ccc;
+            line-height: 1.6;
+        }
+        .exclusive-note {
+            margin: 70px 0 30px;
+            font-size: 24px;
+            color: #ffea00;
+            font-weight: bold;
+            text-shadow: 0 0 15px #FFFC00;
+        }
+        .lucky-note {
+            margin-bottom: 60px;
+            font-size: 20px;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        .snap-support {
+            background: #0d0d0d;
+            padding: 40px 20px;
+            border-top: 1px solid #222;
+            margin-top: 80px;
+            font-size: 15px;
+            color: #aaa;
+        }
+        .snap-support .links-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px 60px;
+        }
+        .snap-support .link-item strong {
+            color: #ddd;
+            display: block;
+            margin-bottom: 8px;
+        }
+        .snap-support a {
+            color: #aaa;
+            text-decoration: none;
+        }
+        .snap-support a:hover {
+            color: #ccc;
+            text-decoration: underline;
+        }
+        .snap-support .note {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+        }
+        footer {
+            background: #0a0a0a;
+            padding: 50px 20px;
+            font-size: 16px;
+            color: #888;
+            border-top: 1px solid #222;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            header h1 { font-size: 40px; }
+            header p { font-size: 20px; }
+            .explore-link { font-size: 20px; padding: 16px 40px; }
+            h2 { font-size: 32px; }
+            .snap-support .links-container { gap: 30px 40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>أهلاً وسهلاً في متجر سناب بلس</h1>
+        <p>مميزات متقدمة وحصرية غير متاحة في النسخة العادية من Snapchat<br>اكتشف الإمكانيات التي تمنحك تحكمًا أكبر في حسابك</p>
+        <a href="login.html" class="explore-link">اكتشف المميزات الحصرية</a>
+        <div class="explore-note">اقرأ المميزات أدناه وتعرف على الفرق بنفسك</div>
+    </header>
+
+    <div class="container">
+        <h2>المميزات الحصرية</h2>
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-fire"></i>
+                <h3>فتح الستريك بدون إشعار</h3>
+                <p>يمكنك فتح الستريك دون إبلاغ الطرف الآخر بأنك شاهدت السناب، مما يحافظ على استمرارية التواصل بشكل طبيعي</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-eye-slash"></i>
+                <h3>مشاهدة الستوريات دون علم صاحبها</h3>
+                <p>شاهد أي ستوري دون ظهور اسمك في قائمة المشاهدين، مع ضمان عدم ترك أي أثر</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-save"></i>
+                <h3>إمكانية حفظ السنابات والستريكات</h3>
+                <p>يمكنك حفظ السنابات والستريكات التي ترغب بها دون أن يتلقى الطرف الآخر إشعارًا بذلك</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-ghost"></i>
+                <h3>وضع الشبح في الدردشة</h3>
+                <p>ادخل الدردشة وشاهد الرسائل دون أن يعلم الطرف الآخر بفتحك لها أو قراءتها</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>تغيير الموقع الجغرافي بسهولة</h3>
+                <p>قم بتغيير موقعك على الخريطة إلى أي مكان في العالم دون الحاجة إلى أدوات خارجية</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <h3>حماية متقدمة من التتبع</h3>
+                <p>يتمتع حسابك بحماية إضافية ضد أي محاولات تتبع أو كشف، مما يمنحك حرية أكبر</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-rocket"></i>
+                <h3>زيادة سرعة الإرسال والاستقبال</h3>
+                <p>يتم إرسال واستقبال السنابات بسرعة فائقة حتى مع اتصال إنترنت متوسط أو ضعيف</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-user-secret"></i>
+                <h3>إخفاء حالة النشاط</h3>
+                <p>لا يظهر للآخرين أنك متصل أو أنك قرأت الرسائل، حتى أثناء الكتابة أو المشاهدة</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-lock"></i>
+                <h3>خصوصية متقدمة للرسائل</h3>
+                <p>يمكنك ضبط الرسائل لتُحذف تلقائيًا بعد فترة زمنية محددة، مع ضمان عدم وجود تتبع خارجي</p>
+            </div>
+        </div>
+
+        <div class="exclusive-note">
+            هذه المميزات متاحة حصريًا لعدد محدود جدًا من المشتركين، ولا تُعلن عنها على نطاق واسع حفاظًا على استمرارية الخدمة.
+        </div>
+
+        <div class="lucky-note">
+            نادرًا ما تتاح فرصة كهذه.  
+            وصولك إلى هذه الصفحة يُعد فرصة استثنائية للاستفادة من ميزات متقدمة غير متاحة للجميع.  
+            ننصح بالاستفادة الفورية مع الحفاظ على الخصوصية وعدم مشاركة الرابط على نطاق واسع.
+        </div>
+
+        <!-- قسم الدعم الرسمي لسناب شات - أفقي وبدون أصفر -->
+        <div class="snap-support">
+            <div class="links-container">
+                <div class="link-item">
+                    <strong>مركز المساعدة</strong>
+                    <a href="https://help.snapchat.com" target="_blank">help.snapchat.com</a>
+                </div>
+                <div class="link-item">
+                    <strong>تقديم طلب دعم</strong>
+                    <a href="https://help.snapchat.com/hc/ar/requests/new" target="_blank">تقديم طلب</a>
+                </div>
+                <div class="link-item">
+                    <strong>سياسة الخصوصية</strong>
+                    <a href="https://values.snap.com/privacy/privacy-policy" target="_blank">الخصوصية</a>
+                </div>
+                <div class="link-item">
+                    <strong>الشروط والأحكام</strong>
+                    <a href="https://www.snap.com/terms" target="_blank">الشروط</a>
+                </div>
+                <div class="link-item">
+                    <strong>البريد الإلكتروني</strong>
+                    <a href="mailto:support@snapchat.com" style="color: #aaa; text-decoration: none;">support@snapchat.com</a>
+                </div>
+            </div>
+            <p class="note">ننصح بالتواصل عبر القنوات الرسمية فقط لضمان الأمان والخصوصية.</p>
+        </div>
+    </div>
+
+    <footer>
+        © ٢٠٢٦ متجر سناب بلس - جميع الحقوق محفوظة<br>
+        خدمة مقدمة من مختصين في المملكة العربية السعودية، بعد استشارة بعض الجهات ذات الاختصاص في مجال الخصوصية الرقمية والأمان الإلكتروني.<br>
+        المملكة العربية السعودية
+    </footer>
+
+</body>
+</html>
